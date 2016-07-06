@@ -1,4 +1,4 @@
-# Welcome to the wmp wiki!
+# Welcome to the WMP wiki!
 
 ## О проекте
 
