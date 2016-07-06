@@ -8,7 +8,7 @@
 
 * [Необходимые действия перед разработкой (Windows)](https://github.com/qreal/wmp/wiki/Необходимые-действия-перед-разработкой-\(Windows\))
 * [Необходимые действия перед разработкой (Ubuntu)](https://github.com/qreal/wmp/wiki/Необходимые-действия-перед-разработкой-\(Ubuntu\))
-* [Общая архитектура проекта](https://github.com/qreal/wmp/wiki/Общая-архитектура)
+* [Общая архитектура изначального проекта](https://github.com/qreal/wmp/wiki/Общая-архитектура)
 * [Примеры](https://github.com/qreal/wmp/wiki/Примеры)
 * [Сборка и работа с приложением Robots_diagram](https://github.com/qreal/wmp/wiki/Сборка-и-работа-с-приложением-Robots_diagram)
 * [Деплой приложения Robots_diagram на существующий tomcat7 сервер (Ubuntu)](https://github.com/qreal/wmp/wiki/Деплой-приложения-Robots_diagram-на-существующий-tomcat7-сервер-\(Ubuntu\))
