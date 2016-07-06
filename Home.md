@@ -22,8 +22,6 @@
 * [Стайлгайды](https://github.com/qreal/wmp/wiki/Style-guides)
 
 ## Рефакторинг
-
-* [Микросервисная архитектура](https://github.com/qreal/wmp/wiki/Микросервисная-архитектура)
 * [Проект новой архитектуры](https://github.com/qreal/wmp/wiki/Проект-новой-архитектуры)
 
 
