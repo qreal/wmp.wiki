@@ -1,8 +1,8 @@
+#Typescript
 
-    #Typescript
-https://github.com/Platypi/style_typescript
+Основные положения соответствуют следующему документу:  https://github.com/Platypi/style_typescript
 
-#Java:
+#Java
 
 Основные положения соответствуют следующему документу: https://google.github.io/styleguide/javaguide.html 
 
