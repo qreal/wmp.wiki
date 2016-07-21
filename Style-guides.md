@@ -20,3 +20,5 @@ https://github.com/Platypi/style_typescript
 4. Protected секция
 5. Private секция
 
+Рекомендуется не использовать package access, а указывать область видимости явно.
+
