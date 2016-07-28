@@ -1,3 +1,7 @@
+#HTML/CSS
+
+Основные положения соответствуют следующему документу:  https://google.github.io/styleguide/htmlcssguide.xml
+
 #Typescript
 
 Основные положения соответствуют следующему документу:  https://github.com/Platypi/style_typescript
