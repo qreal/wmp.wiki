@@ -1,0 +1,1 @@
+For now the best way is to use `buildAppSplitted.sh` shell script. Windows users should ~~suffer~~ wait a little until we migrate to maven-based build process.
