@@ -4,13 +4,13 @@
 * [Libraries and frameworks in use](https://github.com/qreal/wmp/wiki/Используемые-технологии)
 * [Code style](https://github.com/qreal/wmp/wiki/Style-guides)
 
-## Architecture
-* [New architecture](https://github.com/qreal/wmp/wiki/Проект-новой-архитектуры)
-* [Previous architecture](https://github.com/qreal/wmp/wiki/Общая-архитектура)
-
 ## Build and run
 * [How to build the project](https://github.com/qreal/wmp/wiki/How-to-build)
 * [How to run the project](https://github.com/qreal/wmp/wiki/How-to-run)
+
+## Architecture
+* [New architecture](https://github.com/qreal/wmp/wiki/Проект-новой-архитектуры)
+* [Previous architecture](https://github.com/qreal/wmp/wiki/Общая-архитектура)
 
 ## Outdated stuff (to be removed)
 * [Примеры](https://github.com/qreal/wmp/wiki/Примеры)
