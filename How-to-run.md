@@ -1,0 +1,17 @@
+## How to run WMP
+
+WMP is a multi-application environment that encompasses a number of web services, so this page describes how it could be properly run.
+
+### Manual console run using Maven goals
+
+The simplest way to run is by running all services using `mvn exec:java` and `mvn tomcat7:run-war` console commands. This is the way Travis CI runs everything (see [travis configuration file](https://github.com/qreal/wmp/blob/develop/.travis.yml#L48) for details). This approach is good enough when your goal is to run everything one single time, but it's not very useful for development since you can't even restart the services without killing all the processes.
+
+### Manual run from IDEA using Maven goals
+
+Open IDEA's _Maven Projects_ tab and double click `exec:java` goal for each module ending with _-service_ and `mvn tomcat7:run-war` for _robots-service_ module. This will create more usable environment: IDEA will create a tab for each maven goal run and all of them can be shut and re-run separately. 
+
+### Automatic run from IDEA using Multirun plugin
+
+Install Multirun IDEA plugin (Settings -> Plugins), create a run configuration for each maven goal that need to be run. Create a new Multirun run configuration: _Run -> Edit Configurations_, then click green `+` top-left icon, select _Multirun_. Add all maven configurations in the _Choose configurations to run_ window. The order of the configurations matters, to work correctly _robots-editor_ should be **the last one** in the list. To start everything just run this newly created Multirun configuration. IDEA should start a tab for each running sub-configuration. 
+
+**NOTE:** current Multirun version has some issues with re-using tabs when re-running the configuration, so be careful to stop everything using _Run -> Stop Multirun_ command. _Run -> Stop_ could also be used if the goal is to start everything and restart only some services later using their own (not Multirun-based) configurations.
