@@ -9,8 +9,8 @@
 * [Previous architecture](https://github.com/qreal/wmp/wiki/Общая-архитектура)
 
 ## Build and run
-* [Initial pre-development setup (Windows)](https://github.com/qreal/wmp/wiki/Необходимые-действия-перед-разработкой-\(Windows\))
-* [Initial pre-development setup (Ubuntu Linux)](https://github.com/qreal/wmp/wiki/Необходимые-действия-перед-разработкой-\(Ubuntu\))
+* [Initial pre-development environment setup (Windows)](https://github.com/qreal/wmp/wiki/Необходимые-действия-перед-разработкой-\(Windows\))
+* [Initial pre-development environment setup (Ubuntu Linux)](https://github.com/qreal/wmp/wiki/Необходимые-действия-перед-разработкой-\(Ubuntu\))
 * [How to build the project](https://github.com/qreal/wmp/wiki/How-to-build)
 * [How to run the project](https://github.com/qreal/wmp/wiki/How-to-run)
 
