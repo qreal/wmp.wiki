@@ -9,7 +9,7 @@ First, make sure that your development environment is set up and ready.
 * create JAVA_HOME environment variable pointing to JDK install directory (e.g. `C:\Program Files\Java\jdk1.8.0_102`)
 * add the path to JDK bin subdirectory (e.g. `C:\Program Files\Java\jdk1.8.0_102\bin`) to PATH environment variable 
 * download Apache Maven binary archive ([link](http://maven.apache.org/download.cgi)) and unpack it somewhere (e.g. `C:\Users\username\bin\apache-maven-3.3.9`)
-* add the path to Maven bin subdirectory ((e.g. `C:\Users\username\bin\apache-maven-3.3.9\bin`)) to PATH environment variable
+* add the path to Maven bin subdirectory (e.g. `C:\Users\username\bin\apache-maven-3.3.9\bin`) to PATH environment variable
 
 Make sure that JDK and Maven are installed correctly by running command `java -version` and `mvn --version` commands. 
 
