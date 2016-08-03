@@ -1,5 +1,16 @@
-First, make sure that your development environment is set up and ready. See the following articles for details:
-* [for Windows users](https://github.com/qreal/wmp/wiki/%D0%9D%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-%D0%BF%D0%B5%D1%80%D0%B5%D0%B4-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%BE%D0%B9-(Windows)); 
-* [for Linux users](https://github.com/qreal/wmp/wiki/%D0%9D%D0%B5%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%D0%B8%D0%BC%D1%8B%D0%B5-%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D1%8F-%D0%BF%D0%B5%D1%80%D0%B5%D0%B4-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%BE%D0%B9-(Ubuntu)).
+First, make sure that your development environment is set up and ready. 
 
-For now the best way to build the project is to use `buildAppSplitted.sh` shell script located in the project root directory. Windows users should ~~suffer~~ wait a little until we migrate to maven-based build process. Or build everything [manually](https://github.com/qreal/wmp/wiki/%D0%A1%D0%B1%D0%BE%D1%80%D0%BA%D0%B0-%D0%B8-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC-Robots_diagram).
+### Configuring Linux environment
+* install JDK 8 ([install guide for Ubuntu](http://tecadmin.net/install-oracle-java-8-jdk-8-ubuntu-via-ppa))
+* install Apache Maven (`sudo apt-get install maven` for Ubuntu-based distros)
+
+### Configuring Windows environment
+* download and install [JDK 8] (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+* create JAVA_HOME environment variable pointing to JDK install directory (e.g. `C:\Program Files\Java\jdk1.8.0_102`)
+* add the path to JDK bin subdirectory (e.g. `C:\Program Files\Java\jdk1.8.0_102\bin`) to PATH environment variable 
+* download Apache Maven binary archive ([link](http://maven.apache.org/download.cgi)) and unpack it somewhere (e.g. `C:\Users\username\bin\apache-maven-3.3.9`)
+* add the path to Maven bin subdirectory ((e.g. `C:\Users\username\bin\apache-maven-3.3.9\bin`)) to PATH environment variable
+
+Make sure that JDK and Maven are installed correctly by running command `java -version` and `mvn --version` commands. 
+
+We use [IntelliJ IDEA](https://www.jetbrains.com/idea/) (preferably Ultimate Edition) and an IDE. Other IDEs or even no IDE should be used at your own risk.
