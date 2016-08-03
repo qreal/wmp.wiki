@@ -4,15 +4,15 @@ WMP is a multi-application environment that encompasses a number of web services
 
 ### Manual console run using Maven goals
 
-The simplest way to run is by running all services using `mvn exec:java` and `mvn tomcat7:run-war` console commands. This is the way Travis CI runs everything (see [travis configuration file](https://github.com/qreal/wmp/blob/develop/.travis.yml#L48) for details). This approach is good enough when your goal is to run everything one single time, but it's not very useful for development since you can't even restart the services without killing all the processes.
+The simplest way to run is by running all services using `mvn exec:java` and `mvn tomcat7:run-war-only` console commands. This is the way Travis CI runs everything (see [travis configuration file](https://github.com/qreal/wmp/blob/maven-build/.travis.yml#L42) for details). This approach is good enough when your goal is to run everything one single time, but it's not very useful for development since you can't even restart the services without killing all the processes.
 
 ### Manual run from IDEA using Maven goals
 
-Open IDEA's _Maven Projects_ tab and double click `exec:java` goal for each module ending with _-service_ and `mvn tomcat7:run-war` for _robots-service_ module. 
+Open IDEA's _Maven Projects_ tab and double click `exec:java` goal for each module ending with _-service_ and `mvn tomcat7:run-war` and/or `mvn tomcat7:run-war-only` for _robots-editor_ module. 
 
 [[/images/maven-goal-run.png]]
 
- [[/images/maven-tomcat-run.png]]
+[[/images/maven-tomcat-run.png]]
 
 This will create more usable environment: IDEA will create a tab for each maven goal run and all of them can be shut and re-run separately. 
 
