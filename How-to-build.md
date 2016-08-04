@@ -13,4 +13,6 @@ First, make sure that your development environment is set up and ready.
 
 Make sure that JDK and Maven are installed correctly by running command `java -version` and `mvn --version` commands. 
 
-We use [IntelliJ IDEA](https://www.jetbrains.com/idea/) (preferably Ultimate Edition) as an IDE. Other IDEs or even no IDE should be used at your own risk.
+To build everything run `mvn install` command in the project root directory.
+
+NOTE: We use [IntelliJ IDEA](https://www.jetbrains.com/idea/) (preferably Ultimate Edition) as an IDE. Other IDEs or even no IDE should be used at your own risk.
