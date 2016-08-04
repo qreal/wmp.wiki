@@ -4,7 +4,7 @@ WMP is a multi-application environment that encompasses a number of web services
 
 ### Manual console run using Maven goals
 
-The simplest way to run is by running each service using `mvn exec:java` and `mvn tomcat7:run-war-only` console commands. This is the way Travis CI runs everything (see [travis configuration file](https://github.com/qreal/wmp/blob/maven-build/.travis.yml#L42) for details). This approach is good enough when your goal is to run everything one single time, but it's not very useful for development since you can't even restart the services without killing all the processes.
+The simplest way to run is by running each service using `mvn exec:java` and `mvn tomcat7:run-war-only` console commands. This is the way Travis CI runs everything (see [travis configuration file](https://github.com/qreal/wmp/blob/maven-build/.travis.yml) for details). This approach is good enough when your goal is to run everything one single time, but it's not very useful for development since you can't even restart the services without killing all the processes.
 
 ### Manual run from IDEA using Maven goals
 
