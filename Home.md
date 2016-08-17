@@ -3,6 +3,7 @@
 ## Organizational stuff
 * [Libraries and frameworks in use](https://github.com/qreal/wmp/wiki/Используемые-технологии)
 * [Code style](https://github.com/qreal/wmp/wiki/Style-guides)
+* [Roadmap](https://github.com/qreal/wmp/wiki/Roadmap)
 
 ## Build and run
 * [How to build the project](https://github.com/qreal/wmp/wiki/How-to-build)
