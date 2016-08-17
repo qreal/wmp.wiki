@@ -1,4 +1,4 @@
-Current WMP roadmap with tasks and their dependencies could be found [here](https://drive.google.com/open?id=0B00yIfwI356AMV9IVDJhbk1OSUU). 
+Current WMP roadmap with tasks and their dependencies could be found [here](https://drive.google.com/open?id=0B00yIfwI356AMV9IVDJhbk1OSUU) (could be opened using [Gantter](https://gantter.com/) online tool). 
 
 Tasks are roughly estimated based on the following scale:
 * 1 point: easy task (e.g. suitable for beginners)
