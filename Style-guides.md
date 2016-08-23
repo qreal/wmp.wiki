@@ -1,3 +1,11 @@
+#Git
+
+Commits should be written according to commit's template placed at the root of repository (.gitcommit file). 
+
+To use template, please, configure your local git configs. Execute this command at the root of the WMP repository:
+`git config commit.template .gitcommit`
+This will configure git to use current commit template.
+
 #HTML/CSS
 
 Основные положения соответствуют следующему документу:  https://google.github.io/styleguide/htmlcssguide.xml
