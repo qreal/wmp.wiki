@@ -2,9 +2,12 @@
 
 WMP is a multi-application environment that encompasses a number of web services, so this page describes how it could be properly run.
 
+## Maven profiles note
+In case you've installed application stating "different-ports" or "travis" profile you will need to start all tomcat services separately. If you've used "one-tomcat-for-all" profile you should start tomcat server defined in deployment/allintomcat executing `mvn tomcat7:run-war -P one-tomcat-for-all`. In all cases be sure to state correct profile (which you've used in process of installation) in every mvn command. In following text in all commands profile name will be substituted with `<profile>`. Place correct profile instead before executing command.
+
 ### Manual console run using Maven goals
 
-The simplest way to run is by running each service using `mvn exec:java` and `mvn tomcat7:run-war-only` console commands. This is the way Travis CI runs everything (see [travis configuration file](https://github.com/qreal/wmp/blob/maven-build/.travis.yml) for details). This approach is good enough when your goal is to run everything one single time, but it's not very useful for development since you can't even restart the services without killing all the processes.
+The simplest way to run is by running each service using `mvn exec:java -P <profile>` and `mvn tomcat7:run-war-only -P <profile>` (for one or all tomcat services depending on installation profile) console commands. This is the way Travis CI runs everything (see [travis configuration file](https://github.com/qreal/wmp/blob/maven-build/.travis.yml) for details). This approach is good enough when your goal is to run everything one single time, but it's not very useful for development since you can't even restart the services without killing all the processes.
 
 ### Manual run from IDEA using Maven goals
 
