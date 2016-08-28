@@ -11,7 +11,7 @@ The simplest way to run is by running each service using `mvn exec:java -P <prof
 
 ### Manual run from IDEA using Maven goals
 
-Open IDEA's _Maven Projects_ tab and double click `exec:java` goal for each module ending with _-service_ and `mvn tomcat7:run-war` and/or `mvn tomcat7:run-war-only` for _robots-editor_ module. 
+Open IDEA's _Maven Projects_ tab and double click `exec:java -P <profile>` goal for each module ending with _-service_ and `mvn tomcat7:run-war -P <profile>` and/or `mvn tomcat7:run-war-only -P <profile>` for dashboard, auth and editor services (or use allintomcat configuration and add `mvn tomcat7:run-war-only -P <profile>` for allintomcat). 
 
 [[/images/maven-goal-run.png]]
 
