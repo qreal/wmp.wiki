@@ -3,7 +3,7 @@
 WMP is a multi-application environment that encompasses a number of web services, so this page describes how it could be properly run.
 
 ## Maven profiles note
-In case you've installed application stating "different-ports" or "travis" profile you will need to start all tomcat services separately. If you've used "one-tomcat-for-all" profile you should start tomcat server defined in deployment/allintomcat executing `mvn tomcat7:run-war -P one-tomcat-for-all`. In all cases be sure to state correct profile (which you've used in process of installation) in every mvn command. In following text in all commands profile name will be substituted with `<profile>`. Place correct profile instead before executing command.
+In case you've installed application stating "different-ports" or "travis" profile you will need to start all tomcat services separately. If you've used "one-tomcat-for-all" profile you should start tomcat server defined in deployment/allintomcat executing `mvn tomcat7:run-war -P one-tomcat-for-all`. In all cases be sure to state correct profile (which you've used in process of installation) in every mvn command. Below the profile name will be substituted with `<profile>` in all commands. Place correct profile name instead before executing commands.
 
 ### Manual console run using Maven goals
 
