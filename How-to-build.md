@@ -15,4 +15,8 @@ Make sure that JDK and Maven are installed correctly by running command `java -v
 
 To build everything run `mvn install` command in the project root directory.
 
+We use maven profiles to configure artifacts. By default one-tomcat-for-all profile will be used. It means that war-files, created after installation, will be configured to deploy on tomcat "allintomcat" configuration, which can be find in deployment directory. To start service you will need to run this deployment scenario.
+
+Of course, you can use other profiles (like "different-ports" profile) or even create your own. In all that cases you will need to run tomcat services separately.
+
 NOTE: We use [IntelliJ IDEA](https://www.jetbrains.com/idea/) (preferably Ultimate Edition) as an IDE. Other IDEs or even no IDE should be used at your own risk.
