@@ -1,5 +1,12 @@
 First, make sure that your development environment is set up and ready. 
 
+### Cloning project
+We use git submodules for some of project's dependencies. So, cloning of WMP project is not as trivial as usually. Execute this commands to clone project:
+* git clone
+* git submodule init
+* git submodule update
+
+
 ### Configuring Linux environment
 * install JDK 8 ([install guide for Ubuntu](http://tecadmin.net/install-oracle-java-8-jdk-8-ubuntu-via-ppa))
 * install Apache Maven (`sudo apt-get install maven` for Ubuntu-based distros)
