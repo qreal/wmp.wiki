@@ -10,7 +10,7 @@ We use git submodules for some of project's dependencies. So, cloning of WMP pro
 ### Configuring Linux environment
 * install JDK 8 ([install guide for Ubuntu](http://tecadmin.net/install-oracle-java-8-jdk-8-ubuntu-via-ppa))
 * install Apache Maven (`sudo apt-get install maven` for Ubuntu-based distros)
-* install Apache Thrift 0.9.3 (Ubuntu users have to build it from source, instruction [here](https://thrift.apache.org/docs/install/debian))
+* install Apache Thrift 0.9.3 (Ubuntu users have to build it from source, instructions [here](https://thrift.apache.org/docs/install/debian) and [here](http://www.saltycrane.com/blog/2011/06/install-thrift-ubuntu-1010-maverick/))
 
 ### Configuring Windows environment
 * download and install [JDK 8] (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
