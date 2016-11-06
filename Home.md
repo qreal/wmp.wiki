@@ -8,6 +8,7 @@
 ## Build and run
 * [How to build the project](https://github.com/qreal/wmp/wiki/How-to-build)
 * [How to run the project](https://github.com/qreal/wmp/wiki/How-to-run)
+* [How to build and run GUI-tests](https://github.com/qreal/wmp/wiki/Frontend-GUI-testing)
 
 ## Architecture
 * [New architecture](https://github.com/qreal/wmp/wiki/Проект-новой-архитектуры)
