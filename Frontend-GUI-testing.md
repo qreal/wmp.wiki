@@ -8,8 +8,10 @@ It is required to have Google [Chrome browser] (https://support.google.com/chrom
 3. Type 'cd ui-testing'
 4. Type 'mvn install'. It builds module and runs tests.
 
-### Using Multirun plugin
+### Using Multirun plugin on Linux
 This character proposes that Multirun plugin is already installed and used for 'all' configuration (see on [How to run] (https://github.com/qreal/wmp/wiki/How-to-run) page).
+
+* Open terminal and type 'sudo apt-get install curl -y'
 
 * Add maven configuration with command clean install -Dscanner=false and your profile.
 
