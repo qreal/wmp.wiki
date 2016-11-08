@@ -12,7 +12,13 @@ It is required to have Google [Chrome browser] (https://support.google.com/chrom
 This character proposes that Multirun plugin is already installed and used for 'all' configuration (see on [How to run] (https://github.com/qreal/wmp/wiki/How-to-run) page.
 
 1. Add maven configuration with command clean install -Dscanner=false and your <profile>.
+
 ![](https://dl.dropboxusercontent.com/u/7124053/runtests1.png)
+
+
 2. Add multirun configuration with all and configuration from point 1.
+
 ![](https://dl.dropboxusercontent.com/u/7124053/runtests2.png)
+
+
 3. If you run this configuration, it setups all modules of wmp and ui-test them. 
