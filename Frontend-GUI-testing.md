@@ -15,7 +15,7 @@ This character proposes that Multirun plugin is already installed and used for '
 
   Type _sudo  apt-get install curl_  if you have Linux 
 
-  and  _brew install curl_  jf you have Mac.
+  and  _brew install curl_  if you have Mac.
 
 
 * Add maven configuration with command clean install -Dscanner=false and your profile.
