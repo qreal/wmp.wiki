@@ -9,7 +9,7 @@ It is required to have Google [Chrome browser] (https://support.google.com/chrom
 4. Type 'mvn install'. It builds module and runs tests.
 
 ### Using Multirun plugin
-This character proposes that Multirun plugin is already installed and used for 'all' configuration (see on [How to run] (https://github.com/qreal/wmp/wiki/How-to-run) page.
+This character proposes that Multirun plugin is already installed and used for 'all' configuration (see on [How to run] (https://github.com/qreal/wmp/wiki/How-to-run) page).
 
 1. Add maven configuration with command clean install -Dscanner=false and your <profile>.
 
