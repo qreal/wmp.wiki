@@ -15,10 +15,8 @@ This character proposes that Multirun plugin is already installed and used for '
 
 ![](https://dl.dropboxusercontent.com/u/7124053/runtests1.png)
 
-
 2. Add multirun configuration with all and configuration from point 1.
 
 ![](https://dl.dropboxusercontent.com/u/7124053/runtests2.png)
-
 
 3. If you run this configuration, it setups all modules of wmp and ui-test them. 
