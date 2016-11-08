@@ -11,8 +11,8 @@ It is required to have Google [Chrome browser] (https://support.google.com/chrom
 ### Using Multirun plugin on Linux or Mac
 This character proposes that Multirun plugin is already installed and used for 'all' configuration (see on [How to run] (https://github.com/qreal/wmp/wiki/How-to-run) page).
 
-* Open terminal. 
-   If you have Linux: _sudo apt-get install curl_ if you have Linux and _brew install curl_ jf you have Mac.
+* Open terminal. Type _sudo apt-get install curl_ if you have Linux 
+  and _brew install curl_ jf you have Mac.
 
 * Add maven configuration with command clean install -Dscanner=false and your profile.
 
