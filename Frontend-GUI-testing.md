@@ -19,4 +19,4 @@ This character proposes that Multirun plugin is already installed and used for '
 
 ![](https://dl.dropboxusercontent.com/u/7124053/runtests2.png)
 
-* If you run this configuration, it setups all modules of wmp and ui-test them. 
+* If you run this configuration, it setups all modules of wmp and ui-tests them. 
