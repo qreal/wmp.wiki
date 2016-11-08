@@ -13,7 +13,7 @@ This character proposes that Multirun plugin is already installed and used for '
 
 1. Add maven configuration with command clean install -Dscanner=false and your <profile>.
 
-![](https://dl.dropboxusercontent.com/u/7124053/runtests1.png)
+![](https://dl.dropboxusercontent.com/u/7124053/runtests1.1. png)
 
 2. Add multirun configuration with all and configuration from point 1.
 
