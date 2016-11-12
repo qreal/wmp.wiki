@@ -6,16 +6,16 @@ It is required to have Google [Chrome browser] (https://support.google.com/chrom
 
 ### Build and run
 1. [Run WMP project] (https://github.com/qreal/wmp/wiki/How-to-run)
-2. Open root WMP directory in terminal
+2. Open a terminal in the root WMP directory
 3. Type 'cd ui-testing'
-4. Type 'mvn install'. It builds module and runs tests.
+4. Type 'mvn install'. It builds the testing module and runs tests.
 
 ### Using Multirun plugin on Linux or Mac
-This character proposes that Multirun plugin is already installed and used for 'all' configuration (see on [How to run] (https://github.com/qreal/wmp/wiki/How-to-run) page).
+Install and setup IDEA Multirun plugin to run all the modules (see on [How to run] (https://github.com/qreal/wmp/wiki/How-to-run) page).
 
 * Open terminal. 
 
-  Type     _sudo  apt-get install curl_      if you have Linux 
+  Type     _sudo  apt-get install curl_      if you have Ubuntu Linux 
 
   and      _brew install curl_               if you have Mac.
 
@@ -25,9 +25,9 @@ This character proposes that Multirun plugin is already installed and used for '
 ![](https://dl.dropboxusercontent.com/u/7124053/runtests1.png)
 
 
-* Add multirun configuration with all and configuration from point 1.
+* Add multirun `all` configuration and configuration from point 1.
 
 ![](https://dl.dropboxusercontent.com/u/7124053/runtests2.png)
 
 
-* If you run this configuration, it setups all modules of wmp and ui-tests them. 
+* If you run this configuration, it runs all wmp modules and UI tests against them. 
