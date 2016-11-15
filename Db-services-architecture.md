@@ -6,5 +6,5 @@ Current implementation of system divides system into two parts. The first one is
 
 2. If functionality influence the objects which belong to various users, this is functionality for  infrastructure services and affiliated with them. Implement it as the superstructure of the one of already existing codes or create totally new infrastructure service.
 
-You can find ER-diagram of the data scheme in the architecture project (db-services-implementation-scheme). ER-diagram of the logical data scheme is presented there as well in the frame of one session (db-services-user-session-scheme).
+You can find ER-diagram of the data scheme in the [architecture project](https://github.com/qreal/wmp/tree/master/UML) (db-services-implementation-scheme diagram). ER-diagram of the logical data scheme is presented there as well in the frame of one session (db-services-user-session-scheme diagram).
 
