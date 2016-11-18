@@ -1,26 +1,23 @@
 # Db-diagram service
 
-This service gives CRUD interface to diagrams and folders. What is more, using CRUD is connected with some special issues.
+This service provides CRUD interface to diagrams and folders.
 
 ## Internal and external representation of the data
 
-The internal representation of the data of the diagram service differs from external representation one which is available for the first line services. All the folders storing in db-diagram service have “many to many” relation. But at the rest of the system folders have “one to many” relation. How could it be this way? In fact, every request to db-diagram service starts from converting internal representation into external or vice versa. In the frame of inner representation the pair (user and folder's parent) is unique. In the frame of outer representation it is true as well for the reason that in the context of one session all the folders are in “one to many” relation. When a folder is being transferring to db-diagram service, method of RelationMapping class is being called, which performs converting a folder from external representation to internal.
+Internal representation of diagram service data differs from external representation which is available for the first line services (e.g. editor-service, dashboard-service etc.). Within the db-diagram service there's a “many-to-many“ relationships between folders and users (a user can own multiple folders and a folder can have multiple owners), but for the rest of the system it's “one-to-many“ (only one owner for each folder). To support this every request to the db-diagram service starts with converting internal representation into external (using RelationMapping class) or vice versa. It is done the following way:
 
-It can be done the following way:
+1. All directly transferred folders are converted to internal representation, fields are filled if it is possible.
 
-1. All directly transferred folders are converted to internal representation, fields are filled if it is possible (in particular, childrenFolders and parentFolders presented that have been transferred in the frame of the same request are converted).
+1. If a folder has been saved before, the last saved copy is loaded and parents of this copy are added to parentFolders property, if they were not directly passed as request arguments.
 
-2. If a folder was saved, the last saved copy would be loaded, and the parents of this copy would be added to parentFolders if they were not directly transferred in the request.
+1. If a folder hasn't been saved before and a folderParentId is set up, a parent with this given id is loaded, and it is added to the folder's parentFolders.  
 
-3. If a folder was not saved and a folderParentId is set up, a parent with named id would be loaded, and it would be added to the parentFolders, if a folder was not transferred in the request.  
-Please pay your attention that we are not considering the situations when a child folder exists in internal representation, but has not been presented in external one. If it could be so, it would mean that a folder with a major group of owners belongs to a folder with minor group of owners. But it does not seem sensible in this area of business.
+Please note that we are not considering situations when a child folder exists in internal representation, but has not been presented in external one. Such situations would mean that a folder with a larger group of owners belongs to a folder with a smaller group of owners. And it does not make sense in this domain.
 
-Converting internal representation to external one is a little bit easier for the reason that we do not add new information, but erase excess. However, it has its own special features. While converting internal representation we need to know the id of the session (user name), because only in this case we are able to build “one to many” folder tree right.
-
-It can be done the following way:
+Converting internal representation to external one is a little bit easier because we don't add new information, only remove some parts of it. However, it has its own special features. While converting internal representation we need to know the id of the session (user name), because only in this case we are able to build “one-to-many” folder tree right. The conversion is done the following way:
 
 1. All the fields except of parents and children are converted directly.
 
-2. Among the parents a folder with the owner equal to session id is looked for. It’s id is added to folderParentId.
+1. Among current folder's parents we look for the folder that has owner id equals to session id. Its id is assigned to the folderParentId field.
 
-3. Children are converted to external representation using the same algorithm and added to childrenFolders field of external representation. The rest of converting process are done using trivial recursive algorithms.
+1. Children are converted to external representation using the same algorithm and added to childrenFolders field of external representation. The rest of converting process is done using trivial recursive algorithms.
