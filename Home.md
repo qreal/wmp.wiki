@@ -13,8 +13,8 @@
 ## Architecture
 * [New architecture](https://github.com/qreal/wmp/wiki/Проект-новой-архитектуры)
 * [Previous architecture](https://github.com/qreal/wmp/wiki/Общая-архитектура)
-* [Db services architecture](https://github.com/qreal/wmp/wiki/Db-services-architecture)
-    * [Db-diagram services architecture](https://github.com/qreal/wmp/wiki/Db-diagram-service-architecture)
+* [Db services architecture](https://github.com/qreal/wmp/blob/master/db-services/README.md)
+    * [Db-diagram services architecture](https://github.com/qreal/wmp/blob/master/db-services/db-diagram-service/README.md)
 
 ## Outdated stuff (to be removed)
 * [Примеры](https://github.com/qreal/wmp/wiki/Примеры)
