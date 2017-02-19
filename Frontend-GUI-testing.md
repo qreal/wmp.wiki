@@ -7,6 +7,7 @@ It is required to have Google [Chrome browser] (https://support.google.com/chrom
 ### Build and run
 1. [Run WMP project] (https://github.com/qreal/wmp/wiki/How-to-run)
 2. Open a terminal in the root WMP directory
+3. Type 'chmod u+x Travis/callTomcat.sh'
 3. Type 'cd ui-testing'
 4. Type 'mvn install'. It builds the testing module and runs tests.
 
