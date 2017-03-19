@@ -1,4 +1,4 @@
-#Git
+# Git
 
 Commits should be written according to commit's template placed at the root of repository (.gitcommit file). 
 
@@ -6,15 +6,15 @@ To use template, please, configure your local git configs. Execute this command 
 `git config commit.template .gitcommit`
 This will configure git to use current commit template.
 
-#HTML/CSS
+# HTML/CSS
 
 Основные положения соответствуют следующему документу:  https://google.github.io/styleguide/htmlcssguide.xml
 
-#Typescript
+# Typescript
 
 Основные положения соответствуют следующему документу:  https://github.com/Platypi/style_typescript
 
-#Java
+# Java
 
 Основные положения соответствуют следующему документу: https://google.github.io/styleguide/javaguide.html 
 
@@ -44,12 +44,12 @@ This will configure git to use current commit template.
 
 Члены класса разделяются одной пустой строкой. Перед первым членом класса добавляется строка, после последнего строки нет. 
 
-##Соглашение об именовании
+## Соглашение об именовании
 Общие правила соответствуют следующему документу: http://www.oracle.com/technetwork/java/codeconventions-135099.html
 
 Существуют некоторые не вошедшие в документ случаи:
 
 * Beans (бины) именуйте так же как переменные, то есть с начальной маленькой буквы, в CamelCase
 
-##Соглашение о документации
+## Соглашение о документации
 Общие правила соответствуют следующему документу: http://www.oracle.com/technetwork/articles/java/index-137868.html
