@@ -5,7 +5,7 @@ WMP includes GUI testing module. These tests setup Chrome browser and emulate us
 It is required to have Google [Chrome browser](https://support.google.com/chrome/answer/95346?co=GENIE.Platform%3DDesktop&hl=en-GB) installed.
 
 ### Build and run
-1. [[Buil WMP project|How-to-build]]
+1. [[Build WMP project|How-to-build]]
 2. [[Run WMP project|How-to-run]]
 3. Open a terminal in the root WMP directory
 4. Type 'chmod u+x Travis/callTomcat.sh'
