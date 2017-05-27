@@ -17,7 +17,7 @@ Currently WMP consists of the following applications:
 * selector-service -- a service which provides selectors for web-services. It is used because of GUI-testing.   
 
 
-_db-*_ services start as stand-alone applications, while auth-service, dashboard-service and editor-service require an instance of tomcat web server to run. selector service starts separately as spring boot application.   
+_db-*_ services start as stand-alone applications, while auth-service, dashboard-service and editor-service require an instance of tomcat web server to run. selector service starts separately as a spring boot application.   
 
 
 ## Maven profiles 
@@ -56,6 +56,9 @@ To run the service double click `exec:java` or `tomcat7:run-war`/`tomcat7:run-wa
 
 [[/images/maven-tomcat-run.png]]
 
+To run selector-service do following steps.
+
+1. Click to button `Execute Maven Goal`.
 
 This will create more usable environment: IDEA will create a tab for each maven goal run and all of them can be shut and re-run separately. 
 
