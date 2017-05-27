@@ -48,7 +48,7 @@ All profile setup and service running activities could be performed using IDEA's
 
 [[/images/maven-profiles.png]]
 
-To run the service double click `exec:java` or `tomcat7:run-war`/`tomcat7:run-war-only` goals (`tomcat7:run-war-only` goal just starts the web server and `tomcat7:run-war` performs _install_ goal before). 
+To run the service (expect selector-service) double click `exec:java` or `tomcat7:run-war`/`tomcat7:run-war-only` goals (`tomcat7:run-war-only` goal just starts the web server and `tomcat7:run-war` performs _install_ goal before). 
 
 
 [[/images/maven-goal-run.png]]
@@ -58,8 +58,14 @@ To run the service double click `exec:java` or `tomcat7:run-war`/`tomcat7:run-wa
 
 To run selector-service do following steps.
 
-1. Click to button `Execute Maven Goal`.
+1. Click the `Execute Maven Goal` icon.
 
+[[/images/maven-execute-goal.png]]
+
+2. Enter the command `spring-boot:run`.
+
+[[/images/maven-execute-boots.png]]
+ 
 This will create more usable environment: IDEA will create a tab for each maven goal run and all of them can be shut and re-run separately. 
 
 
@@ -69,19 +75,16 @@ This will create more usable environment: IDEA will create a tab for each maven 
 Install Multirun IDEA plugin (_Settings -> Plugins_).
 
 
-Using _Maven Projects_ tool window or _Run -> Edit Configurations_ window create one run configuration for each maven goal that need to be run. 
+Using _Maven Projects_ tool window or _Run -> Edit Configurations_ window create one run configuration for each maven goal that need to be run. Add maven goals (click the `+` top-left icon, select _Maven_). When done _Edit Configurations_ window should look like this:
 
 
-[[/images/maven-configurations-add.png]]
+[[/images/maven-config.png]]
 
+Tomcat configuration should look like this:
 
-When done _Edit Configurations_ window should look like this:
+[[images/tomcat-config.png]]
 
-
-[[/images/maven-configurations-list.png]]
-
-
-Create a new Multirun run configuration (click the green `+` top-left icon, select _Multirun_). Add all maven configurations in the _Choose configurations to run_ window. The order of the configurations matters, to work correctly _robots-editor_ should be **the last one** in the list. Set the delay value into 2-3 seconds (should be even more if your hardware is super slow).
+Create a new Multirun run configuration (click the `+` top-left icon, select _Multirun_). Add all maven configurations in the _Choose configurations to run_ window. The order of the configurations matters, to work correctly _tomcat_ should be **the last one** in the list. Set the delay value into 2-3 seconds (should be even more if your hardware is super slow).
 
 
 [[/images/multirun-config.png]]
