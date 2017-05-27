@@ -5,11 +5,12 @@ WMP includes GUI testing module. These tests setup Chrome browser and emulate us
 It is required to have Google [Chrome browser](https://support.google.com/chrome/answer/95346?co=GENIE.Platform%3DDesktop&hl=en-GB) installed.
 
 ### Build and run
-1. [[Run WMP project|How-to-run]]
-2. Open a terminal in the root WMP directory
-3. Type 'chmod u+x Travis/callTomcat.sh'
-3. Type 'cd ui-testing'
-4. Type 'mvn install'. It builds the testing module and runs tests.
+1. [[Buil WMP project|How-to-build]]
+2. [[Run WMP project|How-to-run]]
+3. Open a terminal in the root WMP directory
+4. Type 'chmod u+x Travis/callTomcat.sh'
+5. Type 'cd ui-testing'
+6. Type 'mvn install'. It builds the testing module and runs tests.
 
 ### Using Multirun plugin on Linux or Mac
 Install and setup IDEA Multirun plugin to run all the modules (see on [[How to run|How-to-run]] page).
