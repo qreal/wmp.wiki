@@ -87,7 +87,7 @@ Tomcat configuration should look like this:
 Create a new Multirun run configuration (click the `+` top-left icon, select _Multirun_). Add all maven configurations in the _Choose configurations to run_ window. The order of the configurations matters, to work correctly _tomcat_ should be **the last one** in the list. Set the delay value into 2-3 seconds (should be even more if your hardware is super slow).
 
 
-[[/images/multirun-config.png]]
+[[/images/multirun.png]]
 
 
 To start everything just run this newly created Multirun configuration. IDEA should start a tab for each running sub-configuration. 
